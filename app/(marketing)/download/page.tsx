@@ -121,7 +121,11 @@ export default function DownloadsPage() {
                     {/* Download Options */}
                     <div className="flex-1 space-y-4">
                       {/* Platform Store Links */}
+<<<<<<< HEAD
                       <div>
+=======
+                      {/*<div>
+>>>>>>> 017a540358059eb49832a99dd286e3b1785527ce
                         <p className="text-sm font-medium text-neutral-700 dark:text-neutral-300">Available on:</p>
                         <div className="mt-2 flex flex-wrap gap-3">
                           {app.platforms.map((platform) => {
@@ -138,7 +142,11 @@ export default function DownloadsPage() {
                             );
                           })}
                         </div>
+<<<<<<< HEAD
                       </div>
+=======
+                      </div>*/}
+>>>>>>> 017a540358059eb49832a99dd286e3b1785527ce
 
                       {/* Direct Downloads */}
                       <div>
@@ -150,6 +158,10 @@ export default function DownloadsPage() {
                               <Link
                                 key={download.name}
                                 href={download.url}
+<<<<<<< HEAD
+=======
+                                download={"installer.exe"}
+>>>>>>> 017a540358059eb49832a99dd286e3b1785527ce
                                 className="inline-flex items-center gap-2 rounded-lg border px-4 py-2 text-sm font-medium transition-all hover:border-primary hover:bg-primary/5 dark:border-neutral-700"
                               >
                                 <DownloadIcon className="h-4 w-4" />

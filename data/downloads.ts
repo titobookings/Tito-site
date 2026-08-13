@@ -1,4 +1,5 @@
 import { 
+<<<<<<< HEAD
   Download, 
   Smartphone, 
   Monitor, 
@@ -21,6 +22,18 @@ import {
   User,
   Briefcase,
   LayoutDashboard,
+=======
+  Smartphone, 
+  Monitor, 
+  Apple,
+  PlayCircle,
+  Store,
+  Bus,
+  Hotel,
+  Users,
+  User,
+  Briefcase,
+>>>>>>> 017a540358059eb49832a99dd286e3b1785527ce
   LucideIcon
 } from 'lucide-react';
 import { PlatformIcon } from '@/components/shared/PlatformIcon';
@@ -82,7 +95,10 @@ export const downloadApps: DownloadApp[] = [
     downloads: [
       { name: 'iOS App', url: '#', icon: Apple, size: '52 MB' },
       { name: 'Android APK', url: '#', icon: Smartphone, size: '38 MB' },
+<<<<<<< HEAD
       { name: 'Desktop App (Windows)', url: '#', icon: Monitor, size: '68 MB' },
+=======
+>>>>>>> 017a540358059eb49832a99dd286e3b1785527ce
     ],
     features: ['Event Management', 'Partner Dashboard', 'Analytics', 'Revenue Tracking'],
   },
@@ -99,10 +115,14 @@ export const downloadApps: DownloadApp[] = [
       { name: 'Google Play', url: '#', icon: PlayCircle },
     ],
     downloads: [
+<<<<<<< HEAD
       { name: 'iOS App', url: '#', icon: Apple, size: '48 MB' },
       { name: 'Android APK', url: '#', icon: Smartphone, size: '35 MB' },
       { name: 'Desktop App (Windows)', url: '#', icon: Monitor, size: '72 MB' },
       { name: 'Desktop App (macOS)', url: '#', icon: Monitor, size: '78 MB' },
+=======
+      { name: 'Desktop App (Windows)', url: '/downloads/Operator Panel 8 Setup 1.0.0.exe', icon: Monitor, size: '285 MB' },
+>>>>>>> 017a540358059eb49832a99dd286e3b1785527ce
     ],
     features: ['Fleet Management', 'Trip Planning', 'Revenue Analytics', 'Driver Scheduling'],
   },
@@ -155,10 +175,14 @@ export const downloadApps: DownloadApp[] = [
       { name: 'Google Play', url: '#', icon: PlayCircle },
     ],
     downloads: [
+<<<<<<< HEAD
       { name: 'iOS App', url: '#', icon: Apple, size: '55 MB' },
       { name: 'Android APK', url: '#', icon: Smartphone, size: '42 MB' },
       { name: 'Desktop App (Windows)', url: '#', icon: Monitor, size: '85 MB' },
       { name: 'Desktop App (macOS)', url: '#', icon: Monitor, size: '92 MB' },
+=======
+      { name: 'Desktop App (Windows)', url: '/downloads/TitoHotel Partner Portal Setup 1.0.0.exe', icon: Monitor, size: '140 MB' },
+>>>>>>> 017a540358059eb49832a99dd286e3b1785527ce
     ],
     features: ['Room Management', 'Guest Profiles', 'Menu Management', 'Revenue Analytics'],
   },
