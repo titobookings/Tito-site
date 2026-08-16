@@ -7,3 +7,4 @@ prisma/start-contract.d.ts linguist-generated
 prisma/ops.json linguist-generated
 prisma/migration.json linguist-generated
 public/downloads/*.exe filter=lfs diff=lfs merge=lfs -text
+public/downloads/*.exe filter=lfs diff=lfs merge=lfs -text
