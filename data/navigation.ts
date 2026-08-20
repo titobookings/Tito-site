@@ -46,7 +46,7 @@ export const mainNavItems: NavItem[] = [
       { label: 'Documentation', href: '/documentation' },
       { label: 'FAQs', href: '/faq' },
       { label: 'Help Centre', href: '/help' },
-      { label: 'Case Studies', href: '/case-studies' },
+      //{ label: 'Case Studies', href: '/case-studies' },
       { label: 'Release Notes', href: '/release-notes' },
       { label: 'Downloads', href: '/download' },
     ],
@@ -101,11 +101,11 @@ export const megaMenuData: Record<string, MegaMenuSection[]> = {
           href: '/platform/mobile',
           description: 'Operate from desktop or on the go with native mobile tools.',
         },
-        {
-          label: 'Pricing',
-          href: '/platform/pricing',
-          description: 'Plans designed for operators, hotels and events.',
-        },
+        // {
+        //   label: 'Pricing',
+        //   href: '/platform/pricing',
+        //   description: 'Plans designed for operators, hotels and events.',
+        // },
         {
           label: 'Workflow',
           href: '/platform/workflow',
