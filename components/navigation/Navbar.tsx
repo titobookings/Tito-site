@@ -37,21 +37,13 @@ export function Navbar() {
           <DesktopNav />
 
           <div className="flex items-center gap-2 lg:hidden">
-<<<<<<< HEAD
-           {/*<SearchDialog />*/}
-=======
             {/* <SearchDialog /> */}
->>>>>>> upstream/master
             <ThemeToggle />
             <MobileNav />
           </div>
 
           <div className="hidden items-center gap-2 lg:flex">
-<<<<<<< HEAD
-            {/*<SearchDialog />*/}
-=======
             {/* <SearchDialog /> */}
->>>>>>> upstream/master
             <ThemeToggle />
           </div>
         </div>
