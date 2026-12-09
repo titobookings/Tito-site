@@ -234,4 +234,8 @@ export default function DownloadsPage() {
       </section>
     </>
   );
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> upstream/master

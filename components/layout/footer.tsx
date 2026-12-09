@@ -92,7 +92,11 @@ export const Footer = () => {
               <li><Link href="/help">Help Centre</Link></li>
               <li><Link href="/documentation">Documentation</Link></li>
               <li><Link href="/faq">FAQs</Link></li>
+<<<<<<< HEAD
               {/* <li><Link href="/case-studies">Case Studies</Link></li> */}
+=======
+              <li><Link href="/case-studies">Case Studies</Link></li>
+>>>>>>> upstream/master
               <li><Link href="/download">Downloads</Link></li>
             </ul>
           </div>

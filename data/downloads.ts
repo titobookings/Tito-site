@@ -86,7 +86,11 @@ export const downloadApps: DownloadApp[] = [
       { name: 'Google Play', url: '#', icon: PlayCircle },
     ],
     downloads: [
+<<<<<<< HEAD
       { name: 'Desktop App (Windows)', url: 'https://github.com/titobookings/Tito-site/releases/download/V1.0.0/Operator.Panel.8.Setup.1.0.0.exe', icon: Monitor, size: '285 MB' },
+=======
+      { name: 'Desktop App (Windows)', url: '/downloads/Operator Panel 8 Setup 1.0.0.exe', icon: Monitor, size: '285 MB' },
+>>>>>>> upstream/master
     ],
     features: ['Fleet Management', 'Trip Planning', 'Revenue Analytics', 'Driver Scheduling'],
   },
@@ -139,7 +143,11 @@ export const downloadApps: DownloadApp[] = [
       { name: 'Google Play', url: '#', icon: PlayCircle },
     ],
     downloads: [
+<<<<<<< HEAD
       { name: 'Desktop App (Windows)', url: 'https://github.com/titobookings/Tito-site/releases/download/V1.0.0/TitoHotel.Partner.Portal.Setup.1.0.0.exe', icon: Monitor, size: '140 MB' },
+=======
+      { name: 'Desktop App (Windows)', url: '/downloads/TitoHotel Partner Portal Setup 1.0.0.exe', icon: Monitor, size: '140 MB' },
+>>>>>>> upstream/master
     ],
     features: ['Room Management', 'Guest Profiles', 'Menu Management', 'Revenue Analytics'],
   },
