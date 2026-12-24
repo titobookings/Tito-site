@@ -1,0 +1,23 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.titobookings.consumer",
+      "sha256_cert_fingerprints": [
+        "BE:76:1C:4C:AE:FB:A2:C9:87:87:85:88:8A:7A:C0:2C:91:3C:DE:ED:58:09:5E:33:A1:6D:98:C2:25:70:71:8C",
+        "FB:40:45:A5:24:68:E4:A0:30:20:96:C0:9C:E5:5D:8E:32:DC:3D:5F:6A:20:B9:48:61:F5:B2:BE:A8:E6:B7:C0"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.titobookings.market",
+      "sha256_cert_fingerprints": [
+        "FB:40:45:A5:24:68:E4:A0:30:20:96:C0:9C:E5:5D:8E:32:DC:3D:5F:6A:20:B9:48:61:F5:B2:BE:A8:E6:B7:C0"
+      ]
+    }
+  }
+]
