@@ -13,6 +13,9 @@ import {
 } from 'lucide-react';
 import { PlatformIcon } from '@/components/shared/PlatformIcon';
 
+// TODO: Replace this placeholder with the public custom domain connected to the R2 bucket.
+const R2_DOWNLOAD_BASE_URL = 'https://downloads.titobookings.com';
+
 export interface DownloadApp {
   id: string;
   name: string;
@@ -51,7 +54,7 @@ export const downloadApps: DownloadApp[] = [
     ],
     downloads: [
       { name: 'iOS App', url: '#', icon: Apple, size: '45 MB' },
-      { name: 'Android APK', url: '#', icon: Smartphone, size: '32 MB' },
+      { name: 'Android APK', url: 'https://play.google.com/store/apps/details?id=com.titobookings.consumer', icon: Smartphone, size: '32 MB' },
     ],
     features: ['Discover Services', 'Book Bookings', 'Manage Reservations', 'View History'],
   },
@@ -69,7 +72,7 @@ export const downloadApps: DownloadApp[] = [
     ],
     downloads: [
       { name: 'iOS App', url: '#', icon: Apple, size: '52 MB' },
-      { name: 'Android APK', url: '#', icon: Smartphone, size: '38 MB' },
+      { name: 'Android APK', url: 'https://play.google.com/store/apps/details?id=com.titobookings.organizer', icon: Smartphone, size: '38 MB' },
     ],
     features: ['Event Management', 'Partner Dashboard', 'Analytics', 'Revenue Tracking'],
   },
@@ -86,7 +89,8 @@ export const downloadApps: DownloadApp[] = [
       { name: 'Google Play', url: '#', icon: PlayCircle },
     ],
     downloads: [
-      { name: 'Desktop App (Windows)', url: '/downloads/Operator Panel 8 Setup 1.0.0.exe', icon: Monitor, size: '285 MB' },
+      // TODO: Replace the object key below with the exact key used in R2.
+      { name: 'Desktop App (Windows)', url: `${R2_DOWNLOAD_BASE_URL}/Tito%20Operator%20Panel%208%20Setup.exe`, icon: Monitor, size: '254 MB' },
     ],
     features: ['Fleet Management', 'Trip Planning', 'Revenue Analytics', 'Driver Scheduling'],
   },
@@ -139,7 +143,8 @@ export const downloadApps: DownloadApp[] = [
       { name: 'Google Play', url: '#', icon: PlayCircle },
     ],
     downloads: [
-      { name: 'Desktop App (Windows)', url: '/downloads/TitoHotel Partner Portal Setup 1.0.0.exe', icon: Monitor, size: '140 MB' },
+      // TODO: Replace the object key below with the exact key used in R2.
+      { name: 'Desktop App (Windows)', url: `${R2_DOWNLOAD_BASE_URL}/Tito%20Hotel%20Partner%20Portal%20Setup.exe`, icon: Monitor, size: '72 MB' },
     ],
     features: ['Room Management', 'Guest Profiles', 'Menu Management', 'Revenue Analytics'],
   },
