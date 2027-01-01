@@ -165,7 +165,7 @@ export function MobileNav() {
                 <Button className="w-full">Become a Partner</Button>
               </Link>
 
-              <Link href="/book-demo" onClick={closeMenu}>
+              <Link href="/demo" onClick={closeMenu}>
                 <Button variant="outline" className="w-full">
                   Book a Demo
                 </Button>

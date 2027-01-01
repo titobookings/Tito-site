@@ -139,7 +139,7 @@ export default function CaseStudiesPage() {
                     </div>
                   )}
 
-                  <Link href={`/resources/case-studies/${study.slug}`}>
+                  <Link href={`/case-studies/${study.slug}`}>
                     <Button variant="ghost" className="mt-4 group/btn">
                       Read Full Story
                       <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover/btn:translate-x-1" />

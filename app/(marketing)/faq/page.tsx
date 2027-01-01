@@ -243,7 +243,7 @@ export default function FAQPage() {
                       <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
                     </Button>
                   </Link>
-                  <Link href="/resources/help-center">
+                  <Link href="/help">
                     <Button size="lg" variant="outline">
                       Visit Help Center
                     </Button>

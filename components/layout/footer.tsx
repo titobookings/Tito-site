@@ -21,7 +21,7 @@ export const Footer = () => {
                 Become a Partner
               </button>
             </Link>
-            <Link href="/book-demo" className="w-full sm:w-auto">
+            <Link href="/demo" className="w-full sm:w-auto">
               <button className="inline-flex w-full items-center justify-center rounded-lg border border-slate-700 bg-transparent px-5 py-3 text-sm font-semibold text-white transition hover:bg-slate-900 sm:w-auto">
                 Book Demo
               </button>

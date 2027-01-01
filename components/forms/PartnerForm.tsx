@@ -316,11 +316,11 @@ export function PartnerForm({ className, onSuccess }: PartnerFormProps) {
             />
             <label htmlFor="agreeToTerms" className="text-sm">
               I agree to the{' '}
-              <a href="/legal/terms" className="text-primary hover:underline">
+              <a href="/terms" className="text-primary hover:underline">
                 Terms of Service
               </a>{' '}
               and{' '}
-              <a href="/legal/privacy" className="text-primary hover:underline">
+              <a href="/privacy-policy" className="text-primary hover:underline">
                 Privacy Policy
               </a>
             </label>

@@ -223,7 +223,7 @@ export default function DownloadsPage() {
                 <Link href="/contact">
                   <Button variant="default">Contact Support</Button>
                 </Link>
-                <Link href="/resources/help-center">
+                <Link href="/help">
                   <Button variant="outline">Visit Help Center</Button>
                 </Link>
               </div>

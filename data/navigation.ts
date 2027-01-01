@@ -39,7 +39,7 @@ export const mainNavItems: NavItem[] = [
   },
   {
     label: 'Resources',
-    href: '/resources',
+    href: '/documentation',
     dropdown: true,
     items: [
       { label: 'Blog', href: '/blog' },
@@ -53,7 +53,7 @@ export const mainNavItems: NavItem[] = [
   },
   {
     label: 'Company',
-    href: '/company',
+    href: '/about',
     dropdown: true,
     items: [
       { label: 'About', href: '/about' },

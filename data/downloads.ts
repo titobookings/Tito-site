@@ -49,11 +49,11 @@ export const downloadApps: DownloadApp[] = [
     gradient: 'from-blue-500 to-blue-600',
     audience: 'General Public / Customers',
     platforms: [
-      { name: 'App Store', url: '#', icon: Apple },
-      { name: 'Google Play', url: '#', icon: PlayCircle },
+      { name: 'App Store', url: 'https://apps.apple.com/search?term=TiTO%20Bookings', icon: Apple },
+      { name: 'Google Play', url: 'https://play.google.com/store/search?q=TiTO%20Bookings&c=apps', icon: PlayCircle },
     ],
     downloads: [
-      { name: 'iOS App', url: '#', icon: Apple, size: '45 MB' },
+      { name: 'iOS App', url: 'https://apps.apple.com/search?term=TiTO%20Bookings', icon: Apple, size: '45 MB' },
       { name: 'Android APK', url: 'https://play.google.com/store/apps/details?id=com.titobookings.consumer', icon: Smartphone, size: '32 MB' },
     ],
     features: ['Discover Services', 'Book Bookings', 'Manage Reservations', 'View History'],
@@ -67,11 +67,11 @@ export const downloadApps: DownloadApp[] = [
     gradient: 'from-purple-500 to-purple-600',
     audience: 'Event Organizers / Partners',
     platforms: [
-      { name: 'App Store', url: '#', icon: Apple },
-      { name: 'Google Play', url: '#', icon: PlayCircle },
+      { name: 'App Store', url: 'https://apps.apple.com/search?term=TiTO%20Orga', icon: Apple },
+      { name: 'Google Play', url: 'https://play.google.com/store/search?q=TiTO%20Orga&c=apps', icon: PlayCircle },
     ],
     downloads: [
-      { name: 'iOS App', url: '#', icon: Apple, size: '52 MB' },
+      { name: 'iOS App', url: 'https://apps.apple.com/search?term=TiTO%20Orga', icon: Apple, size: '52 MB' },
       { name: 'Android APK', url: 'https://play.google.com/store/apps/details?id=com.titobookings.organizer', icon: Smartphone, size: '38 MB' },
     ],
     features: ['Event Management', 'Partner Dashboard', 'Analytics', 'Revenue Tracking'],
@@ -85,8 +85,8 @@ export const downloadApps: DownloadApp[] = [
     gradient: 'from-green-500 to-green-600',
     audience: 'Bus Companies',
     platforms: [
-      { name: 'App Store', url: '#', icon: Apple },
-      { name: 'Google Play', url: '#', icon: PlayCircle },
+      { name: 'App Store', url: 'https://apps.apple.com/search?term=TiTO%20Bus%20Operator', icon: Apple },
+      { name: 'Google Play', url: 'https://play.google.com/store/search?q=TiTO%20Bus%20Operator&c=apps', icon: PlayCircle },
     ],
     downloads: [
       // TODO: Replace the object key below with the exact key used in R2.
@@ -103,12 +103,12 @@ export const downloadApps: DownloadApp[] = [
     gradient: 'from-orange-500 to-orange-600',
     audience: 'Bus Drivers',
     platforms: [
-      { name: 'App Store', url: '#', icon: Apple },
-      { name: 'Google Play', url: '#', icon: PlayCircle },
+      { name: 'App Store', url: 'https://apps.apple.com/search?term=TiTO%20Driver', icon: Apple },
+      { name: 'Google Play', url: 'https://play.google.com/store/search?q=TiTO%20Driver&c=apps', icon: PlayCircle },
     ],
     downloads: [
-      { name: 'iOS App', url: '#', icon: Apple, size: '28 MB' },
-      { name: 'Android APK', url: '#', icon: Smartphone, size: '22 MB' },
+      { name: 'iOS App', url: 'https://apps.apple.com/search?term=TiTO%20Driver', icon: Apple, size: '28 MB' },
+      { name: 'Android APK', url: 'https://play.google.com/store/search?q=TiTO%20Driver&c=apps', icon: Smartphone, size: '22 MB' },
     ],
     features: ['Trip Management', 'Passenger Manifests', 'Live Updates', 'Route Navigation'],
   },
@@ -121,12 +121,12 @@ export const downloadApps: DownloadApp[] = [
     gradient: 'from-cyan-500 to-cyan-600',
     audience: 'Ticketing Agents',
     platforms: [
-      { name: 'App Store', url: '#', icon: Apple },
-      { name: 'Google Play', url: '#', icon: PlayCircle },
+      { name: 'App Store', url: 'https://apps.apple.com/search?term=TiTO%20Agent', icon: Apple },
+      { name: 'Google Play', url: 'https://play.google.com/store/search?q=TiTO%20Agent&c=apps', icon: PlayCircle },
     ],
     downloads: [
-      { name: 'iOS App', url: '#', icon: Apple, size: '32 MB' },
-      { name: 'Android APK', url: '#', icon: Smartphone, size: '26 MB' },
+      { name: 'iOS App', url: 'https://apps.apple.com/search?term=TiTO%20Agent', icon: Apple, size: '32 MB' },
+      { name: 'Android APK', url: 'https://play.google.com/store/search?q=TiTO%20Agent&c=apps', icon: Smartphone, size: '26 MB' },
     ],
     features: ['Sell Tickets', 'Issue Reservations', 'Customer Management', 'Payment Processing'],
   },
@@ -139,8 +139,8 @@ export const downloadApps: DownloadApp[] = [
     gradient: 'from-rose-500 to-rose-600',
     audience: 'Hotel & Lodge Owners',
     platforms: [
-      { name: 'App Store', url: '#', icon: Apple },
-      { name: 'Google Play', url: '#', icon: PlayCircle },
+      { name: 'App Store', url: 'https://apps.apple.com/search?term=TiTO%20Hotel', icon: Apple },
+      { name: 'Google Play', url: 'https://play.google.com/store/search?q=TiTO%20Hotel&c=apps', icon: PlayCircle },
     ],
     downloads: [
       // TODO: Replace the object key below with the exact key used in R2.

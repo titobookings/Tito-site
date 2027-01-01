@@ -75,7 +75,7 @@ export default function MobileAppsPage() {
                       </div>
                     </div>
                   </Link>
-                  <Link href="#" className="transition-transform hover:scale-105">
+                  <Link href="https://play.google.com/store/apps/details?id=com.titobookings.consumer" className="transition-transform hover:scale-105">
                     <div className="flex items-center gap-3 rounded-xl bg-neutral-900 px-5 py-3 text-white dark:bg-primary dark:text-neutral-900">
                        <Image className='mr-2 h-6 w-6' src={'/icons/google-play.svg'} alt='apple' width={24} height={24}/>
                       <div>
@@ -269,7 +269,7 @@ export default function MobileAppsPage() {
                     App Store
                   </Button>
                 </Link>
-                <Link href="#">
+                <Link href="https://play.google.com/store/apps/details?id=com.titobookings.consumer" target="_blank" rel="noopener noreferrer">
                   <Button size="lg" variant="outline" className="gap-2">
                     <Smartphone className="h-5 w-5" />
                     Google Play

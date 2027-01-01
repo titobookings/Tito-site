@@ -26,7 +26,7 @@ const searchData: SearchResult[] = [
   { id: 'integrations', title: 'Integrations', description: 'Connect with other tools', href: '/platform/integrations', category: 'Platform' },
   { id: 'security', title: 'Security', description: 'Enterprise-grade security', href: '/platform/security', category: 'Platform' },
   { id: 'pricing', title: 'Pricing', description: 'Choose your plan', href: '/platform/pricing', category: 'Platform' },
-  { id: 'mobile-apps', title: 'Mobile Apps', description: 'iOS and Android apps', href: '/platform/mobile-apps', category: 'Platform' },
+  { id: 'mobile-apps', title: 'Mobile Apps', description: 'iOS and Android apps', href: '/platform/mobile', category: 'Platform' },
   { id: 'analytics', title: 'Analytics', description: 'Data-driven insights', href: '/platform/analytics', category: 'Platform' },
   
   // Solutions
@@ -47,10 +47,10 @@ const searchData: SearchResult[] = [
   
   // Resources
   { id: 'blog', title: 'Blog', description: 'Latest insights and updates', href: '/blog', category: 'Resources' },
-  { id: 'documentation', title: 'Documentation', description: 'Guides and tutorials', href: '/resources/documentation', category: 'Resources' },
+  { id: 'documentation', title: 'Documentation', description: 'Guides and tutorials', href: '/documentation', category: 'Resources' },
   { id: 'faq', title: 'FAQs', description: 'Frequently asked questions', href: '/faq', category: 'Resources' },
-  { id: 'help-center', title: 'Help Center', description: 'Get support', href: '/resources/help-center', category: 'Resources' },
-  { id: 'case-studies', title: 'Case Studies', description: 'Success stories', href: '/resources/case-studies', category: 'Resources' },
+  { id: 'help-center', title: 'Help Center', description: 'Get support', href: '/help', category: 'Resources' },
+  { id: 'case-studies', title: 'Case Studies', description: 'Success stories', href: '/case-studies', category: 'Resources' },
   
   // Company
   { id: 'about', title: 'About', description: 'Learn about TiTO', href: '/about', category: 'Company' },

@@ -279,7 +279,7 @@ export function Contact() {
 
               <p className="mt-4 text-center text-xs text-neutral-500">
                 By submitting this form, you agree to our{' '}
-                <Link href="/legal/privacy" className="text-primary hover:underline">
+                <Link href="/privacy-policy" className="text-primary hover:underline">
                   Privacy Policy
                 </Link>
               </p>

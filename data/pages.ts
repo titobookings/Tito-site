@@ -260,7 +260,7 @@ export const mediaKitItems: MediaKitItem[] = [
     icon: FileImage,
     type: 'PNG, SVG',
     size: '2.5 MB',
-    downloadUrl: '/media-kit/logo.zip',
+    downloadUrl: '/media-kit',
   },
   {
     id: 'brand-guidelines',
@@ -269,7 +269,7 @@ export const mediaKitItems: MediaKitItem[] = [
     icon: FileText,
     type: 'PDF',
     size: '4.2 MB',
-    downloadUrl: '/media-kit/brand-guidelines.pdf',
+    downloadUrl: '/media-kit',
   },
   {
     id: 'press-images',
@@ -278,7 +278,7 @@ export const mediaKitItems: MediaKitItem[] = [
     icon: Image,
     type: 'JPG, PNG',
     size: '15 MB',
-    downloadUrl: '/media-kit/press-images.zip',
+    downloadUrl: '/media-kit',
   },
   {
     id: 'product-screenshots',
@@ -287,7 +287,7 @@ export const mediaKitItems: MediaKitItem[] = [
     icon: Monitor,
     type: 'PNG',
     size: '8 MB',
-    downloadUrl: '/media-kit/screenshots.zip',
+    downloadUrl: '/media-kit',
   },
   {
     id: 'icon-pack',
@@ -296,7 +296,7 @@ export const mediaKitItems: MediaKitItem[] = [
     icon: Palette,
     type: 'SVG, PNG',
     size: '3 MB',
-    downloadUrl: '/media-kit/icons.zip',
+    downloadUrl: '/media-kit',
   },
   {
     id: 'press-release',
@@ -305,7 +305,7 @@ export const mediaKitItems: MediaKitItem[] = [
     icon: FileText,
     type: 'DOCX',
     size: '1.2 MB',
-    downloadUrl: '/media-kit/press-release.docx',
+    downloadUrl: '/media-kit',
   },
   {
     id: 'product-video',
@@ -314,7 +314,7 @@ export const mediaKitItems: MediaKitItem[] = [
     icon: Video,
     type: 'MP4',
     size: '45 MB',
-    downloadUrl: '/media-kit/product-video.mp4',
+    downloadUrl: '/media-kit',
   },
   {
     id: 'media-kit',
@@ -323,7 +323,7 @@ export const mediaKitItems: MediaKitItem[] = [
     icon: Download,
     type: 'ZIP',
     size: '78 MB',
-    downloadUrl: '/media-kit/complete.zip',
+    downloadUrl: '/media-kit',
   },
 ];
 
